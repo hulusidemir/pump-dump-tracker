@@ -1,0 +1,16 @@
+# Özel Yapılandırmalar (Sırlar)
+config.yaml
+
+# Veritabanı ve Geçici Dosyalar
+pdt.db
+pdt.db-shm
+pdt.db-wal
+
+# Go Derleme ve Bağımlılık Dosyaları
+/bin/
+/vendor/
+*.exe
+*.test
+
+# Diğer
+.DS_Store

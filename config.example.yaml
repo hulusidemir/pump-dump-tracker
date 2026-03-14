@@ -1,0 +1,37 @@
+# Pump & Dump Tracker Configuration (Example)
+# COPY THIS FILE TO config.yaml AND FILL IN YOUR DETAILS
+
+telegram:
+  bot_token: "YOUR_TELEGRAM_BOT_TOKEN_HERE"
+  chat_id: "YOUR_CHAT_ID_HERE"
+
+trading:
+  notional_usdt: 1000.0
+  tp_levels:
+    - 1.0
+    - 2.0
+    - 3.0
+  sl_pct: 5.0
+
+detection:
+  z_score_threshold: 3.0
+  buy_volume_ratio_min: 0.70
+  imbalance_ratio_min: 2.0
+  rolling_window_sec: 30
+  baseline_window_sec: 3600
+  dual_confirm_window_ms: 5000
+
+websocket:
+  reconnect_base_ms: 500
+  reconnect_max_ms: 30000
+  reconnect_jitter: 0.3
+  ping_interval_sec: 20
+  read_buffer_size: 4096
+  write_buffer_size: 4096
+
+database:
+  path: "./pdt.db"
+
+dashboard:
+  enabled: true
+  listen_addr: ":8080"
