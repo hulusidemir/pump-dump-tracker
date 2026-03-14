@@ -213,6 +213,7 @@ const dashboardHTML = `<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PDT // Pump & Dump Tracker</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M8 14 L16 2 L24 14 Z' fill='%2300ff41'/><path d='M8 18 L16 30 L24 18 Z' fill='%23f87171'/></svg>">
 <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
 <style>
   :root { --bg: #0a0a0a; --surface: #111111; --border: #1e1e1e; --accent: #00ff41; --dim: #555; }
